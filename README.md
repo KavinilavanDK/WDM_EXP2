@@ -1,5 +1,6 @@
 ### EX2 Generating Association Rules for Employee dataset using Apriori Algorithm
-### DATE: 
+### Name: KAVI NILAVAN DK
+### RegNo: 212223230103
 ### AIM: To generate associate rules for the employee dataset using Apriori Algorithm.
 ### Description:
 In data mining, association rule learning is a popular and well researched method for discovering interesting
@@ -42,6 +43,7 @@ G40,high,yes,excellent,yes
 7) Explorer shows many options. In that click on ‘open file’ and select the arff file
 8) Click on edit button which shows buying table on weka.
 ### OUTPUT:
+<img width="1507" height="902" alt="image" src="https://github.com/user-attachments/assets/78b714ce-a25f-4416-a65a-8cff7a11c3ba" />
 
 
 ### Procedure for Association Rules:
@@ -53,5 +55,7 @@ G40,high,yes,excellent,yes
 6) Click on Start button and output will be displayed on the right side of the window.
 
 ### OUTPUT:
+<img width="1717" height="910" alt="image" src="https://github.com/user-attachments/assets/97f9addd-c183-4500-bb80-1b08cfae0505" />
 
 ### RESULT: 
+Thus to generate associate rules for the employee dataset using apriori algorithm is implemented.
