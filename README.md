@@ -1,4 +1,4 @@
-### EX2 Generating Association Rules for Employee dataset using Apriori Algorithm
+### EX: 2 Generating Association Rules for Employee dataset using Apriori Algorithm
 ### Name: KAVI NILAVAN DK
 ### RegNo: 212223230103
 ### AIM: To generate associate rules for the employee dataset using Apriori Algorithm.
